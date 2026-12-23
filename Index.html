@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UZAVI - Tindica en AR</title>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+<style>
+body{margin:0;font-family:sans-serif;background:#111;color:white;text-align:center}
+model-viewer{width:100vw;height:75vh;background:#000}
+.boton{background:#e67e22;color:white;padding:14px 20px;border-radius:30px;border:none;font-size:18px;margin:10px}
+</style>
+</head>
+<body>
+<h2>UZAVI - Tlaxiaco</h2>
+<p>Platillo Tindica - Tócalo y míralo en tu mesa</p>
+<model-viewer src="https://raw.githubusercontent.com/marvin1987-debug/tindica/main/Tindica.glb"
+ar ar-modes="webxr scene-viewer quick-look"
+camera-controls auto-rotate
+alt="Tindica UZAVI">
+<button slot="ar-button" class="boton">👉 VER EN TU MESA EN AR 👈</button>
+</model-viewer>
+<p>Escanea tu mesa y pon el platillo donde quieras</p>
+</body>
+</html>
